@@ -25,7 +25,7 @@ Focused on native Android (Kotlin, Jetpack Compose, Coroutines/Flow) and clean a
 * `I` explore the art of storytelling.
 
 ### Hardware
-* **Laptop:** ASUS TUF A16 16 / 512gb | AMD Ryzen 7 170 + RTX 4050 MAX-Q
+* **Laptop:** ASUS TUF A16 16 / 512gb | AMD Ryzen 7 170 + RTX 4050
 * **Phone:** Motorola G84 5G
 * **Mouse:** VXE R1 SE +
 * **IEMs:** KZ Castor Bass Edition

@@ -1,5 +1,5 @@
 
-# Hi, I'm [JustDeax](https://github.com/JustDeax/JustDeax)
+# Hi, I'm [JustDeax](https://github.com/JustDeax)
 
 ### Software Engineering Student | Android Developer
 Focused on native Android (Kotlin, Jetpack Compose, Coroutines/Flow) and clean architecture. Passionate about robust system design and currently expanding into JVM backend engineering.
